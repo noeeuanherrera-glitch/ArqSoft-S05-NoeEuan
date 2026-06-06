@@ -1,0 +1,23 @@
+﻿@model CitasApp.Models.Paciente
+
+@{
+    ViewData["Title"] = "Detalle del Paciente";
+}
+
+<div class="container mt-4">
+    <div class="card">
+        <div class="card-header bg-info text-white">
+            <h3>Expediente de Paciente</h3>
+        </div>
+        <div class="card-body">
+            <p><strong>ID:</strong> @Model.Id</p>
+            <p><strong>Nombre completo:</strong> @Model.Nombre @Model.Apellido</p>
+            <p><strong>Correo electrónico:</strong> @Model.Email</p>
+            <p><strong>Teléfono:</strong> @Model.Telefono</p>
+        </div>
+        <div class="card-footer">
+            <a asp-controller="Cita" asp-action="PorPaciente" asp-route-pacienteId="@Model.Id" class="btn btn-primary">Ver Citas de este Paciente</a>
+            <a asp-action="Index" class="btn btn-secondary">Volver a la Lista</a>
+        </div>
+    </div>
+</div>

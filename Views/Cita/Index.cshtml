@@ -1,0 +1,38 @@
+﻿@model IEnumerable<CitasApp.Controllers.CitaDetalleViewModel>
+
+@{
+    ViewData["Title"] = "Agenda General de Citas";
+}
+
+<div class="container mt-4">
+    <h2>Agenda de Citas Médicas</h2>
+    <table class="table table-hover table-bordered mt-3">
+        <thead class="table-dark">
+            <tr>
+                <th>Fecha</th>
+                <th>Hora</th>
+                <th>Paciente</th>
+                <th>Médico</th>
+                <th>Motivo</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var cita in Model)
+            {
+                <tr>
+                    <td>@cita.Fecha.ToString("dd/MM/yyyy")</td>
+                    <td>@cita.Hora.ToString("hh:mm tt")</td>
+                    <td>@cita.NombrePaciente</td>
+                    <td>@cita.NombreMedico</td>
+                    <td>@cita.Motivo</td>
+                    <td>
+                        <span class="badge @(cita.Estado == "Confirmada" ? "bg-success" : "bg-warning text-dark")">
+                            @cita.Estado
+                        </span>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

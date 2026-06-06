@@ -1,0 +1,22 @@
+﻿@model CitasApp.Models.Medico
+
+@{
+    ViewData["Title"] = "Detalle del Médico";
+}
+
+<div class="container mt-4">
+    <div class="card">
+        <div class="card-header bg-success text-white">
+            <h3>Perfil Profesional</h3>
+        </div>
+        <div class="card-body">
+            <p><strong>ID:</strong> @Model.Id</p>
+            <p><strong>Médico:</strong> @Model.Nombre</p>
+            <p><strong>Especialidad:</strong> @Model.Especialidad</p>
+            <p><strong>Número de Licencia:</strong> @Model.NumeroLicencia</p>
+        </div>
+        <div class="card-footer">
+            <a asp-action="Index" class="btn btn-secondary">Volver</a>
+        </div>
+    </div>
+</div>
