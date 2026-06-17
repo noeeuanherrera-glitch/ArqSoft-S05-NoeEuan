@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="CitasApp.csproj" />
+  <Project Path="../CitasApp.Domain/CitasApp.Domain.csproj" Id="0311960c-d59b-49fd-a193-fa4d9fe6fe54" />
+  <Project Path="../CitasApp.Infrastructure/CitasApp.Infrastructure.csproj" Id="7bfa41d1-6847-4a45-9658-29db7e87c248" />
+  <Project Path="CitasApp.Web.csproj" />
 </Solution>
